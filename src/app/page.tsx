@@ -17,6 +17,9 @@ export default function HomePage() {
           <div className="text-white font-bold text-4xl">
             Sigmoid
           </div>
+          <Link href="/contact" className="text-gray-300 text-lg hover:text-white">
+            Contact
+          </Link>
         </div>
       </header>
 

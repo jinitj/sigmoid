@@ -166,7 +166,7 @@ export default function MinimalPage() {
             </h2>
           </div>
           
-          <Link href="https://calendly.com/sjinobs2811/30min" target="_blank" rel="noopener noreferrer">
+          <Link href="https://calendly.com/thesigmoidstudio/30min" target="_blank" rel="noopener noreferrer">
             <Button 
               variant="outline" 
               className="bg-white text-black border-white text-lg py-6 px-12 rounded-full hover:bg-gray-100 mt-12"
@@ -191,7 +191,7 @@ export default function MinimalPage() {
               comprehensive growth marketing solutions for ambitious companies
             </p>
             
-            <Link href="https://calendly.com/sjinobs2811/30min" target="_blank" rel="noopener noreferrer">
+            <Link href="https://calendly.com/thesigmoidstudio/30min" target="_blank" rel="noopener noreferrer">
               <Button 
                 variant="outline" 
                 className="bg-white text-black border-white text-lg py-6 px-12 rounded-full hover:bg-gray-100"
@@ -430,7 +430,7 @@ export default function MinimalPage() {
           </div>
           
           <div className="relative z-20 mt-8">
-            <Link href="https://calendly.com/sjinobs2811/30min" target="_blank" rel="noopener noreferrer">
+            <Link href="https://calendly.com/thesigmoidstudio/30min" target="_blank" rel="noopener noreferrer">
               <Button 
                 variant="outline" 
                 className="bg-white text-black border-white text-lg py-6 px-12 rounded-full hover:bg-gray-100"

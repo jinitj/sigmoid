@@ -157,7 +157,7 @@ export default function HomePage() {
         <div className="relative z-10 max-w-4xl mx-auto space-y-8 md:space-y-12 px-4">
           <div className="space-y-4 md:space-y-6">
             <p className="text-gray-300 text-lg md:text-xl leading-relaxed">
-              if you&apos;re building something that matters, we want to help you tell that story.
+              if you&apos;re building something that matters, we want to help you tell that story.{" "}
               <br className="hidden sm:block" />
               come, tell us about what you&apos;re building and we will ask you:
             </p>

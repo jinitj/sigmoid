@@ -75,7 +75,7 @@ export default function ContactForm() {
         )}
         {status === "error" && (
           <span className="text-red-400">
-            that didn&apos;t send. please try again, or schedule a call below.
+            that didn&apos;t send. please try again, or use one of the buttons above.
           </span>
         )}
       </p>

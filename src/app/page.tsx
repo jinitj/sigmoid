@@ -170,7 +170,7 @@ export default function HomePage() {
             </h2>
           </div>
           
-          <Link href="https://calendly.com/thesigmoidstudio/30min" target="_blank" rel="noopener noreferrer">
+          <Link href="/contact">
             <Button 
               variant="outline" 
               className="bg-white text-black border-white text-base md:text-lg py-4 md:py-6 px-8 md:px-12 rounded-full hover:bg-gray-100 mt-8 md:mt-12"
@@ -434,7 +434,7 @@ export default function HomePage() {
           </div>
           
           <div className="relative z-20 mt-8">
-            <Link href="https://calendly.com/thesigmoidstudio/30min" target="_blank" rel="noopener noreferrer">
+            <Link href="/contact">
               <Button 
                 variant="outline" 
                 className="bg-white text-black border-white text-lg py-6 px-12 rounded-full hover:bg-gray-100"

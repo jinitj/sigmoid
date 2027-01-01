@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Button } from "@/components/ui/button";
 import ContactForm from "./contact-form";
 
 export const metadata: Metadata = {
@@ -29,17 +30,22 @@ export default function ContactPage() {
 
           <ContactForm />
 
-          <p className="text-gray-400 text-center">
-            prefer to talk?{" "}
-            <Link
-              href="https://calendly.com/thesigmoidstudio/30min"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white underline underline-offset-4 hover:text-gray-300"
+          <div className="space-y-6 text-center">
+            <p className="text-gray-400">prefer to talk?</p>
+            <Button
+              asChild
+              variant="outline"
+              className="w-full bg-black text-white border-white text-base md:text-lg py-6 rounded-full hover:bg-gray-900 hover:text-white"
             >
-              schedule a call
-            </Link>
-          </p>
+              <Link
+                href="https://calendly.com/thesigmoidstudio/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Schedule a Call
+              </Link>
+            </Button>
+          </div>
         </div>
       </main>
     </div>
